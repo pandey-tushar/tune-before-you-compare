@@ -1,0 +1,9 @@
+stim==1.15.0
+PyMatching==2.3.1
+ldpc==2.4.1
+numpy==1.26.4
+scipy==1.17.1
+matplotlib==3.10.8
+pytest==9.0.3
+# only for the learned-decoder demos in run/ml_*.py
+torch==2.11.0

@@ -1,0 +1,32 @@
+{
+ "surface_3": {
+  "osd_order": 7,
+  "max_iter": 60,
+  "ms_scaling_factor": 0.625
+ },
+ "surface_5": {
+  "osd_order": 7,
+  "max_iter": 60,
+  "ms_scaling_factor": 0.625
+ },
+ "surface_7": {
+  "osd_order": 7,
+  "max_iter": 60,
+  "ms_scaling_factor": 0.625
+ },
+ "bb72": {
+  "osd_order": 7,
+  "max_iter": 60,
+  "ms_scaling_factor": 0.625
+ },
+ "bb144": {
+  "osd_order": 7,
+  "max_iter": 60,
+  "ms_scaling_factor": 0.625
+ },
+ "bb288": {
+  "osd_order": 7,
+  "max_iter": 60,
+  "ms_scaling_factor": 0.625
+ }
+}

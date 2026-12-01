@@ -1,0 +1,46 @@
+[
+ {
+  "family": "bb288_circuit",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.002,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0125,
+   "ops_per_shot": 82639680.0,
+   "nonconverge_frac": 1.0,
+   "us_per_shot": 4014012.4687499343,
+   "shots": 80
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "230304e"
+ },
+ {
+  "family": "bb288_circuit",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.003,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.1,
+   "ops_per_shot": 82639680.0,
+   "nonconverge_frac": 1.0,
+   "us_per_shot": 43813172.98875001,
+   "shots": 80
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "230304e"
+ }
+]

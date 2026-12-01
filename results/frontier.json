@@ -1,0 +1,4142 @@
+[
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00225,
+   "ops_per_shot": 284.3316,
+   "nonconverge_frac": 0.00185,
+   "us_per_shot": 9.635824999713805,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00155,
+   "ops_per_shot": 284.3316,
+   "nonconverge_frac": 0.00185,
+   "us_per_shot": 9.96725000004517,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0015,
+   "ops_per_shot": 284.3316,
+   "nonconverge_frac": 0.00185,
+   "us_per_shot": 9.991575000458397,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00145,
+   "ops_per_shot": 252.72,
+   "nonconverge_frac": 0.00185,
+   "us_per_shot": 11.720375000004424,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0015,
+   "ops_per_shot": 275.4432,
+   "nonconverge_frac": 0.00135,
+   "us_per_shot": 9.774815000128001,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.001,
+   "ops_per_shot": 275.4432,
+   "nonconverge_frac": 0.00135,
+   "us_per_shot": 10.039544999744976,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00085,
+   "ops_per_shot": 275.4432,
+   "nonconverge_frac": 0.00135,
+   "us_per_shot": 9.981649999826914,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00115,
+   "ops_per_shot": 246.0672,
+   "nonconverge_frac": 0.00135,
+   "us_per_shot": 11.703045000467682,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.00195,
+   "ops_per_shot": 289.1808,
+   "nonconverge_frac": 0.00165,
+   "us_per_shot": 11.021715000242693,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.00125,
+   "ops_per_shot": 289.1808,
+   "nonconverge_frac": 0.00165,
+   "us_per_shot": 21.373830000084126,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.00105,
+   "ops_per_shot": 289.1808,
+   "nonconverge_frac": 0.00165,
+   "us_per_shot": 16.596854999806965,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.00115,
+   "ops_per_shot": 250.2252,
+   "nonconverge_frac": 0.00165,
+   "us_per_shot": 17.35613499986357,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.01475,
+   "ops_per_shot": 497.448,
+   "nonconverge_frac": 0.012125,
+   "us_per_shot": 26.254149999658694,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.011375,
+   "ops_per_shot": 497.448,
+   "nonconverge_frac": 0.012125,
+   "us_per_shot": 27.312537498801248,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.01075,
+   "ops_per_shot": 497.448,
+   "nonconverge_frac": 0.012125,
+   "us_per_shot": 20.794000000023516,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.01175,
+   "ops_per_shot": 430.731,
+   "nonconverge_frac": 0.012125,
+   "us_per_shot": 23.354099999778555,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.01725,
+   "ops_per_shot": 511.218,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 16.463012500025798,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.013,
+   "ops_per_shot": 511.218,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 17.799324999941746,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.01225,
+   "ops_per_shot": 511.218,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 16.78348750101577,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0135,
+   "ops_per_shot": 435.132,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 27.061012500780635,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.016125,
+   "ops_per_shot": 510.678,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 15.59651249954186,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.012625,
+   "ops_per_shot": 510.678,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 21.775375000288477,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.011375,
+   "ops_per_shot": 510.678,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 24.299874999996973,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.012375,
+   "ops_per_shot": 440.613,
+   "nonconverge_frac": 0.0125,
+   "us_per_shot": 19.307837499582092,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0485,
+   "ops_per_shot": 901.152,
+   "nonconverge_frac": 0.036,
+   "us_per_shot": 18.601150000904454,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0375,
+   "ops_per_shot": 901.152,
+   "nonconverge_frac": 0.036,
+   "us_per_shot": 20.28177499960293,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.03375,
+   "ops_per_shot": 901.152,
+   "nonconverge_frac": 0.036,
+   "us_per_shot": 24.93257499736501,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.03675,
+   "ops_per_shot": 819.018,
+   "nonconverge_frac": 0.036,
+   "us_per_shot": 24.927974998718128,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0515,
+   "ops_per_shot": 934.578,
+   "nonconverge_frac": 0.0375,
+   "us_per_shot": 29.378625000390457,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.04275,
+   "ops_per_shot": 934.578,
+   "nonconverge_frac": 0.0375,
+   "us_per_shot": 19.32252500046161,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0395,
+   "ops_per_shot": 934.578,
+   "nonconverge_frac": 0.0375,
+   "us_per_shot": 22.0349500013981,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0425,
+   "ops_per_shot": 841.752,
+   "nonconverge_frac": 0.0375,
+   "us_per_shot": 37.17585000049439,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0505,
+   "ops_per_shot": 883.548,
+   "nonconverge_frac": 0.03575,
+   "us_per_shot": 28.98382499915897,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.04,
+   "ops_per_shot": 883.548,
+   "nonconverge_frac": 0.03575,
+   "us_per_shot": 34.856825001043035,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.03775,
+   "ops_per_shot": 883.548,
+   "nonconverge_frac": 0.03575,
+   "us_per_shot": 19.724875000974862,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.03975,
+   "ops_per_shot": 821.502,
+   "nonconverge_frac": 0.03575,
+   "us_per_shot": 35.86887499841396,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.19375,
+   "ops_per_shot": 2385.558,
+   "nonconverge_frac": 0.131,
+   "us_per_shot": 28.226675000041723,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.16275,
+   "ops_per_shot": 2385.558,
+   "nonconverge_frac": 0.131,
+   "us_per_shot": 38.75219999827095,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.1535,
+   "ops_per_shot": 2385.558,
+   "nonconverge_frac": 0.131,
+   "us_per_shot": 49.2962999996962,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.1625,
+   "ops_per_shot": 2315.25,
+   "nonconverge_frac": 0.131,
+   "us_per_shot": 41.63347500070813,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.19275,
+   "ops_per_shot": 2419.578,
+   "nonconverge_frac": 0.13625,
+   "us_per_shot": 36.15472499950556,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.161,
+   "ops_per_shot": 2419.578,
+   "nonconverge_frac": 0.13625,
+   "us_per_shot": 31.089000000065425,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.15275,
+   "ops_per_shot": 2419.578,
+   "nonconverge_frac": 0.13625,
+   "us_per_shot": 59.36859999928856,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.16225,
+   "ops_per_shot": 2349.756,
+   "nonconverge_frac": 0.13625,
+   "us_per_shot": 41.92635000072187,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.207,
+   "ops_per_shot": 2537.19,
+   "nonconverge_frac": 0.143,
+   "us_per_shot": 37.53842500009341,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.17475,
+   "ops_per_shot": 2537.19,
+   "nonconverge_frac": 0.143,
+   "us_per_shot": 35.1016000022355,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.16725,
+   "ops_per_shot": 2537.19,
+   "nonconverge_frac": 0.143,
+   "us_per_shot": 41.96684999988065,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb72",
+  "distance": 6,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.17475,
+   "ops_per_shot": 2479.248,
+   "nonconverge_frac": 0.143,
+   "us_per_shot": 38.477574998978525,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00145,
+   "ops_per_shot": 545.832,
+   "nonconverge_frac": 0.00145,
+   "us_per_shot": 30.77962999959709,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00065,
+   "ops_per_shot": 545.832,
+   "nonconverge_frac": 0.00145,
+   "us_per_shot": 30.911030000424944,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0002,
+   "ops_per_shot": 545.832,
+   "nonconverge_frac": 0.00145,
+   "us_per_shot": 37.03313000005437,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00065,
+   "ops_per_shot": 516.996,
+   "nonconverge_frac": 0.00145,
+   "us_per_shot": 34.85020999942208,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0013,
+   "ops_per_shot": 545.8536,
+   "nonconverge_frac": 0.0013,
+   "us_per_shot": 33.27089000013075,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0007,
+   "ops_per_shot": 545.8536,
+   "nonconverge_frac": 0.0013,
+   "us_per_shot": 36.194789999717614,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0001,
+   "ops_per_shot": 545.8536,
+   "nonconverge_frac": 0.0013,
+   "us_per_shot": 35.21185499994317,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0007,
+   "ops_per_shot": 513.7776,
+   "nonconverge_frac": 0.0013,
+   "us_per_shot": 34.696380000241334,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0016,
+   "ops_per_shot": 555.984,
+   "nonconverge_frac": 0.0016,
+   "us_per_shot": 32.02390000005835,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.001,
+   "ops_per_shot": 555.984,
+   "nonconverge_frac": 0.0016,
+   "us_per_shot": 26.233879999927012,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.00015,
+   "ops_per_shot": 555.984,
+   "nonconverge_frac": 0.0016,
+   "us_per_shot": 40.36354999989271,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.001,
+   "ops_per_shot": 522.0072,
+   "nonconverge_frac": 0.0016,
+   "us_per_shot": 37.63446000011754,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00975,
+   "ops_per_shot": 894.402,
+   "nonconverge_frac": 0.009625,
+   "us_per_shot": 40.523224999560625,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.005375,
+   "ops_per_shot": 894.402,
+   "nonconverge_frac": 0.009625,
+   "us_per_shot": 33.81286250078119,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.001,
+   "ops_per_shot": 894.402,
+   "nonconverge_frac": 0.009625,
+   "us_per_shot": 37.587699998766766,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.005375,
+   "ops_per_shot": 873.99,
+   "nonconverge_frac": 0.009625,
+   "us_per_shot": 34.931712500110734,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00875,
+   "ops_per_shot": 898.938,
+   "nonconverge_frac": 0.00875,
+   "us_per_shot": 50.1394375005475,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0035,
+   "ops_per_shot": 898.938,
+   "nonconverge_frac": 0.00875,
+   "us_per_shot": 44.80714999954216,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.000625,
+   "ops_per_shot": 898.938,
+   "nonconverge_frac": 0.00875,
+   "us_per_shot": 44.87720000179252,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0035,
+   "ops_per_shot": 867.726,
+   "nonconverge_frac": 0.00875,
+   "us_per_shot": 54.81183749907359,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.007,
+   "ops_per_shot": 841.428,
+   "nonconverge_frac": 0.007,
+   "us_per_shot": 33.627200000410085,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.003625,
+   "ops_per_shot": 841.428,
+   "nonconverge_frac": 0.007,
+   "us_per_shot": 32.76390000064566,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.00125,
+   "ops_per_shot": 841.428,
+   "nonconverge_frac": 0.007,
+   "us_per_shot": 39.306337499510846,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.003625,
+   "ops_per_shot": 812.268,
+   "nonconverge_frac": 0.007,
+   "us_per_shot": 58.142649999354035,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0295,
+   "ops_per_shot": 1691.496,
+   "nonconverge_frac": 0.0295,
+   "us_per_shot": 54.17857499924139,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0135,
+   "ops_per_shot": 1691.496,
+   "nonconverge_frac": 0.0295,
+   "us_per_shot": 35.72712499953923,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.00325,
+   "ops_per_shot": 1691.496,
+   "nonconverge_frac": 0.0295,
+   "us_per_shot": 40.529999998398125,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0135,
+   "ops_per_shot": 1679.616,
+   "nonconverge_frac": 0.0295,
+   "us_per_shot": 48.055849998490885,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.02475,
+   "ops_per_shot": 1563.408,
+   "nonconverge_frac": 0.02475,
+   "us_per_shot": 37.926200002402766,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0095,
+   "ops_per_shot": 1563.408,
+   "nonconverge_frac": 0.02475,
+   "us_per_shot": 51.625274998514215,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00225,
+   "ops_per_shot": 1563.408,
+   "nonconverge_frac": 0.02475,
+   "us_per_shot": 59.606024999084184,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0095,
+   "ops_per_shot": 1550.88,
+   "nonconverge_frac": 0.02475,
+   "us_per_shot": 57.11599999995087,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0235,
+   "ops_per_shot": 1524.96,
+   "nonconverge_frac": 0.0235,
+   "us_per_shot": 45.37915000037174,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.01125,
+   "ops_per_shot": 1524.96,
+   "nonconverge_frac": 0.0235,
+   "us_per_shot": 42.655774999730056,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.00325,
+   "ops_per_shot": 1524.96,
+   "nonconverge_frac": 0.0235,
+   "us_per_shot": 48.15147500266903,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.01125,
+   "ops_per_shot": 1520.964,
+   "nonconverge_frac": 0.0235,
+   "us_per_shot": 50.58547500084387,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.1405,
+   "ops_per_shot": 5311.008,
+   "nonconverge_frac": 0.139,
+   "us_per_shot": 66.78342500163126,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0605,
+   "ops_per_shot": 5311.008,
+   "nonconverge_frac": 0.139,
+   "us_per_shot": 87.57085000252118,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.03025,
+   "ops_per_shot": 5311.008,
+   "nonconverge_frac": 0.139,
+   "us_per_shot": 113.51409999770112,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0605,
+   "ops_per_shot": 5304.312,
+   "nonconverge_frac": 0.139,
+   "us_per_shot": 93.50570000242442,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.14575,
+   "ops_per_shot": 5395.896,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 79.31350000217208,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.07025,
+   "ops_per_shot": 5395.896,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 96.16079999977956,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0325,
+   "ops_per_shot": 5395.896,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 118.00865000259364,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.07025,
+   "ops_per_shot": 5395.896,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 109.03587500069989,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.13975,
+   "ops_per_shot": 5279.58,
+   "nonconverge_frac": 0.1385,
+   "us_per_shot": 90.51822499895934,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.062,
+   "ops_per_shot": 5279.58,
+   "nonconverge_frac": 0.1385,
+   "us_per_shot": 88.95087500059162,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.03175,
+   "ops_per_shot": 5279.58,
+   "nonconverge_frac": 0.1385,
+   "us_per_shot": 101.48612500051968,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb144",
+  "distance": 12,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.062,
+   "ops_per_shot": 5279.256,
+   "nonconverge_frac": 0.1385,
+   "us_per_shot": 105.19042500163778,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.002,
+   "ops_per_shot": 1167.9984,
+   "nonconverge_frac": 0.002,
+   "us_per_shot": 57.2955900002853,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1167.9984,
+   "nonconverge_frac": 0.002,
+   "us_per_shot": 55.66955499962205,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1167.9984,
+   "nonconverge_frac": 0.002,
+   "us_per_shot": 66.53273999982048,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1154.0448,
+   "nonconverge_frac": 0.002,
+   "us_per_shot": 60.267990000284044,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0019,
+   "ops_per_shot": 1167.0048,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 63.152365000132704,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1167.0048,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 71.06845500020427,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1167.0048,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 71.57952000052319,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1151.5392,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 73.93905999997514,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0019,
+   "ops_per_shot": 1164.1536,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 63.58159500014154,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1164.1536,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 56.15894499933347,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1164.1536,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 53.36638500011759,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.01,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 1146.4416,
+   "nonconverge_frac": 0.0019,
+   "us_per_shot": 61.30233500007307,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.011875,
+   "ops_per_shot": 2185.056,
+   "nonconverge_frac": 0.011875,
+   "us_per_shot": 78.23392499994952,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2185.056,
+   "nonconverge_frac": 0.011875,
+   "us_per_shot": 85.1418875008676,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2185.056,
+   "nonconverge_frac": 0.011875,
+   "us_per_shot": 80.27511249929375,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2182.356,
+   "nonconverge_frac": 0.011875,
+   "us_per_shot": 84.42746249966149,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.01125,
+   "ops_per_shot": 2150.604,
+   "nonconverge_frac": 0.01125,
+   "us_per_shot": 71.83192500087898,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2150.604,
+   "nonconverge_frac": 0.01125,
+   "us_per_shot": 78.3884249995026,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2150.604,
+   "nonconverge_frac": 0.01125,
+   "us_per_shot": 89.65202499894076,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2144.772,
+   "nonconverge_frac": 0.01125,
+   "us_per_shot": 72.9741124996508,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.01325,
+   "ops_per_shot": 2257.74,
+   "nonconverge_frac": 0.01325,
+   "us_per_shot": 62.27927500003717,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2257.74,
+   "nonconverge_frac": 0.01325,
+   "us_per_shot": 68.40377499975148,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2257.74,
+   "nonconverge_frac": 0.01325,
+   "us_per_shot": 75.00866250120453,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.02,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 2256.66,
+   "nonconverge_frac": 0.01325,
+   "us_per_shot": 63.964237500840674,
+   "shots": 8000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0315,
+   "ops_per_shot": 4094.712,
+   "nonconverge_frac": 0.0315,
+   "us_per_shot": 93.37779999987106,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 4094.712,
+   "nonconverge_frac": 0.0315,
+   "us_per_shot": 88.44844999839552,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 4094.712,
+   "nonconverge_frac": 0.0315,
+   "us_per_shot": 142.97495000209892,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 4094.712,
+   "nonconverge_frac": 0.0315,
+   "us_per_shot": 116.00117499983753,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0335,
+   "ops_per_shot": 4216.32,
+   "nonconverge_frac": 0.0335,
+   "us_per_shot": 94.8962250004115,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00025,
+   "ops_per_shot": 4216.32,
+   "nonconverge_frac": 0.0335,
+   "us_per_shot": 118.3010499989905,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 4216.32,
+   "nonconverge_frac": 0.0335,
+   "us_per_shot": 123.8800249993801,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00025,
+   "ops_per_shot": 4216.104,
+   "nonconverge_frac": 0.0335,
+   "us_per_shot": 106.77597500034608,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.03675,
+   "ops_per_shot": 4281.984,
+   "nonconverge_frac": 0.03675,
+   "us_per_shot": 91.09882499978994,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 4281.984,
+   "nonconverge_frac": 0.03675,
+   "us_per_shot": 116.81234999923618,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 4281.984,
+   "nonconverge_frac": 0.03675,
+   "us_per_shot": 148.3989999978803,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.03,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0,
+   "ops_per_shot": 4281.984,
+   "nonconverge_frac": 0.03675,
+   "us_per_shot": 129.7907000007399,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.15125,
+   "ops_per_shot": 12721.752,
+   "nonconverge_frac": 0.15125,
+   "us_per_shot": 157.40549999827635,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0145,
+   "ops_per_shot": 12721.752,
+   "nonconverge_frac": 0.15125,
+   "us_per_shot": 186.75995000012335,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0035,
+   "ops_per_shot": 12721.752,
+   "nonconverge_frac": 0.15125,
+   "us_per_shot": 311.3275249997969,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0145,
+   "ops_per_shot": 12721.752,
+   "nonconverge_frac": 0.15125,
+   "us_per_shot": 261.94055000087246,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.14425,
+   "ops_per_shot": 12492.144,
+   "nonconverge_frac": 0.14425,
+   "us_per_shot": 202.45915000123205,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.01475,
+   "ops_per_shot": 12492.144,
+   "nonconverge_frac": 0.14425,
+   "us_per_shot": 229.93515000052867,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00525,
+   "ops_per_shot": 12492.144,
+   "nonconverge_frac": 0.14425,
+   "us_per_shot": 354.9432500003604,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.01475,
+   "ops_per_shot": 12492.144,
+   "nonconverge_frac": 0.14425,
+   "us_per_shot": 241.32884999926318,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bp",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.14325,
+   "ops_per_shot": 12362.544,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 154.19937499973457,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd0",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.012,
+   "ops_per_shot": 12362.544,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 174.5656749990303,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bposd_cs",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0035,
+   "ops_per_shot": 12362.544,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 298.82789999828674,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "bb288",
+  "distance": 18,
+  "decoder": "bplsd",
+  "p": 0.05,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.012,
+   "ops_per_shot": 12362.544,
+   "nonconverge_frac": 0.14325,
+   "us_per_shot": 210.66602499922737,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0152,
+   "us_per_shot": 0.5973350002022926,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0154,
+   "us_per_shot": 0.33255999951506965,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0156,
+   "us_per_shot": 0.7596050003485288,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.07125,
+   "ops_per_shot": 11834.412,
+   "nonconverge_frac": 0.19425,
+   "us_per_shot": 87.03197499926318,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0195,
+   "ops_per_shot": 11834.412,
+   "nonconverge_frac": 0.19425,
+   "us_per_shot": 58.35980000119889,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.017,
+   "ops_per_shot": 11834.412,
+   "nonconverge_frac": 0.19425,
+   "us_per_shot": 91.47630000006757,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0195,
+   "ops_per_shot": 7201.575,
+   "nonconverge_frac": 0.19425,
+   "us_per_shot": 65.58405000032508,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0645,
+   "ops_per_shot": 12580.02,
+   "nonconverge_frac": 0.19975,
+   "us_per_shot": 55.38700000033714,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.013,
+   "ops_per_shot": 12580.02,
+   "nonconverge_frac": 0.19975,
+   "us_per_shot": 88.65312499983702,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0105,
+   "ops_per_shot": 12580.02,
+   "nonconverge_frac": 0.19975,
+   "us_per_shot": 115.5126499979815,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.013,
+   "ops_per_shot": 7377.261,
+   "nonconverge_frac": 0.19975,
+   "us_per_shot": 71.50795000052312,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.06225,
+   "ops_per_shot": 12299.571,
+   "nonconverge_frac": 0.193,
+   "us_per_shot": 77.7230249987042,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.01475,
+   "ops_per_shot": 12299.571,
+   "nonconverge_frac": 0.193,
+   "us_per_shot": 63.338774998555884,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.013,
+   "ops_per_shot": 12299.571,
+   "nonconverge_frac": 0.193,
+   "us_per_shot": 90.51202500268118,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 3,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.01475,
+   "ops_per_shot": 7150.11,
+   "nonconverge_frac": 0.193,
+   "us_per_shot": 86.8953249992046,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0124,
+   "us_per_shot": 2.8744600000209175,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.01165,
+   "us_per_shot": 4.505909999716096,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0109,
+   "us_per_shot": 4.2061699998157565,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.1575,
+   "ops_per_shot": 188435.628,
+   "nonconverge_frac": 0.6015,
+   "us_per_shot": 1740.7457000008435,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0235,
+   "ops_per_shot": 188435.628,
+   "nonconverge_frac": 0.6015,
+   "us_per_shot": 1895.5472000016016,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0155,
+   "ops_per_shot": 188435.628,
+   "nonconverge_frac": 0.6015,
+   "us_per_shot": 6003.810349997366,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0235,
+   "ops_per_shot": 186341.454,
+   "nonconverge_frac": 0.6015,
+   "us_per_shot": 2016.3138499992785,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.1425,
+   "ops_per_shot": 179270.802,
+   "nonconverge_frac": 0.5715,
+   "us_per_shot": 2002.1307499991965,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0155,
+   "ops_per_shot": 179270.802,
+   "nonconverge_frac": 0.5715,
+   "us_per_shot": 2187.122900002578,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0095,
+   "ops_per_shot": 179270.802,
+   "nonconverge_frac": 0.5715,
+   "us_per_shot": 6463.526999999885,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.0155,
+   "ops_per_shot": 177742.08,
+   "nonconverge_frac": 0.5715,
+   "us_per_shot": 2046.382749998884,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.149,
+   "ops_per_shot": 182721.06,
+   "nonconverge_frac": 0.581,
+   "us_per_shot": 1714.0767000018968,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.016,
+   "ops_per_shot": 182721.06,
+   "nonconverge_frac": 0.581,
+   "us_per_shot": 1796.5205000000424,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.0125,
+   "ops_per_shot": 182721.06,
+   "nonconverge_frac": 0.581,
+   "us_per_shot": 5435.789200004365,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 5,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.016,
+   "ops_per_shot": 180731.97,
+   "nonconverge_frac": 0.581,
+   "us_per_shot": 1633.292350001284,
+   "shots": 2000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.0081,
+   "us_per_shot": 11.71972999945865,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.00815,
+   "us_per_shot": 10.616884999762988,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "mwpm",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.009,
+   "us_per_shot": 12.643075000232784,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.238,
+   "ops_per_shot": 1079204.224,
+   "nonconverge_frac": 0.974,
+   "us_per_shot": 9953.277200004475,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.015333333333333332,
+   "ops_per_shot": 1079204.224,
+   "nonconverge_frac": 0.974,
+   "us_per_shot": 12459.218200005125,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.006,
+   "ops_per_shot": 1079204.224,
+   "nonconverge_frac": 0.974,
+   "us_per_shot": 86905.95720000177,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 0,
+  "metrics": {
+   "ler": 0.016,
+   "ops_per_shot": 1079204.224,
+   "nonconverge_frac": 0.974,
+   "us_per_shot": 12147.469066665508,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.22933333333333333,
+   "ops_per_shot": 1077681.1733333333,
+   "nonconverge_frac": 0.9733333333333334,
+   "us_per_shot": 10440.628199993324,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.01,
+   "ops_per_shot": 1077681.1733333333,
+   "nonconverge_frac": 0.9733333333333334,
+   "us_per_shot": 12930.395199994868,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.004,
+   "ops_per_shot": 1077681.1733333333,
+   "nonconverge_frac": 0.9733333333333334,
+   "us_per_shot": 86788.71546666294,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 1,
+  "metrics": {
+   "ler": 0.011333333333333334,
+   "ops_per_shot": 1077681.1733333333,
+   "nonconverge_frac": 0.9733333333333334,
+   "us_per_shot": 11480.886200006353,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bp",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.226,
+   "ops_per_shot": 1077275.8453333334,
+   "nonconverge_frac": 0.972,
+   "us_per_shot": 10878.755533330454,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bposd0",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.012,
+   "ops_per_shot": 1077275.8453333334,
+   "nonconverge_frac": 0.972,
+   "us_per_shot": 12663.962533328837,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bposd_cs",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.006666666666666667,
+   "ops_per_shot": 1077275.8453333334,
+   "nonconverge_frac": 0.972,
+   "us_per_shot": 85391.71853332664,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ },
+ {
+  "family": "surface",
+  "distance": 7,
+  "decoder": "bplsd",
+  "p": 0.006,
+  "seed": 2,
+  "metrics": {
+   "ler": 0.010666666666666666,
+   "ops_per_shot": 1077275.8453333334,
+   "nonconverge_frac": 0.972,
+   "us_per_shot": 11711.963333335007,
+   "shots": 1500
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "311fcf0"
+ }
+]

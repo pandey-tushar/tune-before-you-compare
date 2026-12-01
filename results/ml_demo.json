@@ -1,0 +1,44 @@
+[
+ {
+  "family": "bb144_mldemo",
+  "distance": 12,
+  "decoder": "compare",
+  "p": 0.03,
+  "seed": "test99",
+  "metrics": {
+   "ml": 0.1747,
+   "bposd_default": 0.1583,
+   "bposd_fair": 0.0027,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "371dbe5-dirty"
+ },
+ {
+  "family": "bb144_mldemo",
+  "distance": 12,
+  "decoder": "compare",
+  "p": 0.04,
+  "seed": "test99",
+  "metrics": {
+   "ml": 0.3389,
+   "bposd_default": 0.3687,
+   "bposd_fair": 0.01,
+   "shots": 20000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "371dbe5-dirty"
+ }
+]

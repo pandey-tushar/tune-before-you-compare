@@ -1,0 +1,44 @@
+[
+ {
+  "family": "bb72_circuit_mldemo",
+  "distance": 6,
+  "decoder": "compare",
+  "p": 0.002,
+  "seed": "test99",
+  "metrics": {
+   "ml": 0.8305,
+   "bposd_inregime": 0.027,
+   "bposd_transferred": 0.081,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "371dbe5-dirty"
+ },
+ {
+  "family": "bb72_circuit_mldemo",
+  "distance": 6,
+  "decoder": "compare",
+  "p": 0.003,
+  "seed": "test99",
+  "metrics": {
+   "ml": 0.98075,
+   "bposd_inregime": 0.12075,
+   "bposd_transferred": 0.20925,
+   "shots": 4000
+  },
+  "versions": {
+   "stim": "1.15.0",
+   "pymatching": "2.3.1",
+   "ldpc": "2.4.1",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1"
+  },
+  "git_hash": "371dbe5-dirty"
+ }
+]
